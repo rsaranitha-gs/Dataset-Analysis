@@ -1,0 +1,34 @@
+
+PROJECT: Real-World Dataset Analysis Using Python
+
+DESCRIPTION:
+This project focuses on analyzing a real-world Superstore
+sales dataset using Python.
+
+Pandas was used to load, clean, filter, sort and group
+the dataset. NumPy supported numerical operations.
+Matplotlib was used to create different visualizations.
+
+The analysis includes sales performance, profit analysis,
+regional performance, product analysis and monthly trends.
+
+Missing values and duplicate records were handled to
+improve data quality.
+
+The final results help identify business patterns and
+support better decision-making.
+
+
+
+WHAT I LEARNED:
+
+1. Importing real-world datasets using Pandas.
+2. Understanding rows, columns and data types.
+3. Handling missing values and duplicate records.
+4. Filtering and sorting large datasets.
+5. Performing groupby and aggregation operations.
+6. Understanding correlation between numerical columns.
+7. Creating charts using Matplotlib.
+8. Identifying useful business insights.
+9. Preparing a data analysis report.
+10. Using Google Colab for Python development.

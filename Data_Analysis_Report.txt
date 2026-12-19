@@ -1,0 +1,19 @@
+
+REAL-WORLD DATA ANALYSIS REPORT
+
+Total Records: 9994
+Total Columns: 22
+
+Total Sales: 2297200.86
+Total Profit: 286397.02
+Total Quantity Sold: 37873
+
+Best Sales Category: Technology
+Best Profit Category: Technology
+Best Sales Region: West
+Top Selling Product: Canon imageCLASS 2200 Advanced Copier
+
+CONCLUSION:
+The dataset was cleaned, explored and analyzed using Python.
+Pandas, NumPy and Matplotlib were used for data processing,
+statistical analysis and visualization.
